@@ -3,7 +3,7 @@
 [![Python](https://img.shields.io/badge/Python-3.7+-blue.svg)](https://www.python.org/downloads/)
 [![PyInstaller](https://img.shields.io/badge/PyInstaller-5.0+-orange.svg)](https://www.pyinstaller.org/)
 [![Rich](https://img.shields.io/badge/Rich-13.0+-green.svg)](https://rich.readthedocs.io/)
-[![Wiki](https://img.shields.io/badge/Wiki-Active-brightgreen.svg)](https://github.com/yourusername/py-to-exe-converter/wiki)
+[![Wiki](https://img.shields.io/badge/Wiki-Active-brightgreen.svg)](https://github.com/EmanuelPlays/PythonToExeConverter/wiki/Wiki-Info)
 
 > **Welcome to the official Py to EXE Converter Wiki! 📚 Your comprehensive guide to mastering Python to executable conversion.**
 
