@@ -393,7 +393,7 @@ A: Yes, actively maintained by EmanuelPlays and the community.
 1. **Fork the repository**
 2. **Clone your fork**
    ```bash
-   git clone https://github.com/yourusername/py-to-exe-converter.git
+   git clone https://github.com/EmanuelPlays/PythonToExeConverter
    ```
 3. **Create a branch**
    ```bash
